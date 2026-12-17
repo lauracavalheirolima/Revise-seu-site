@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container login-container">
+        <h1>Login</h1>
+        <p class="descricao">Entre com os dados cadastrados.</p>
+
+        <form id="formLogin">
+            <div class="campo">
+                <label for="inputLogin">E-mail</label>
+                <input type="email" id="inputLogin" placeholder="Digite seu e-mail" required>
+            </div>
+            <div class="campo">
+                <label for="inputSenha">Senha</label>
+                <input type="password" id="inputSenha" placeholder="Digite sua senha" required>
+            </div>
+            <button type="submit">Entrar</button>
+            <p id="mensagemLogin" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="link-acesso">Ainda não tem cadastro? <a href="index.html">Cadastre-se</a></p>
+    </main>
+    <script src="login.js"></script>
+</body>
+</html>

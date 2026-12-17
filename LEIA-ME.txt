@@ -1,0 +1,41 @@
+PROJETO: CADASTRO E LOGIN COM JAVASCRIPT E LOCALSTORAGE
+
+CONEXÃO DAS PÁGINAS COM JAVASCRIPT
+- index.html carrega script.js, responsável pelo cadastro e pela listagem.
+- login.html carrega login.js, responsável pela validação do acesso.
+- principal.html carrega principal.js, responsável por exibir o usuário conectado,
+  impedir acesso sem login e encerrar a sessão.
+
+ARQUIVOS
+- index.html: tela de cadastro.
+- login.html: tela de login.
+- principal.html: página após o login.
+- style.css: estilos das páginas.
+- script.js: cadastro, armazenamento e listagem dos usuários.
+- login.js: validação do login.
+- principal.js: controle da sessão e botão sair.
+
+COMO TESTAR
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Cadastre nome, sobrenome, e-mail e senha.
+4. Clique em "Fazer login".
+5. Digite o e-mail e a senha cadastrados.
+6. O sistema abre principal.html e mostra o nome do usuário.
+7. Clique em "Sair" para encerrar a sessão.
+
+RECURSOS DE JAVASCRIPT UTILIZADOS
+- document.getElementById() para acessar elementos HTML.
+- addEventListener() para conectar formulários e botões às funções.
+- preventDefault() para impedir o envio padrão do formulário.
+- JSON.parse() e JSON.stringify() para converter os dados.
+- localStorage.getItem(), setItem() e removeItem() para persistência local.
+- spread operator (...) para adicionar cadastros sem apagar os anteriores.
+- some() para verificar se o e-mail já existe.
+- find() para localizar o usuário no login.
+- forEach() para percorrer e exibir os usuários.
+- createElement(), textContent() e appendChild() para montar a listagem.
+
+OBSERVAÇÃO
+Este é um projeto didático. O localStorage não é seguro para armazenar senhas
+em aplicações reais, pois os dados podem ser consultados pelo navegador.

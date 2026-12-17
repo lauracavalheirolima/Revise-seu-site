@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Cadastro de Usuários</h1>
+        <p class="descricao">Preencha os campos para criar sua conta.</p>
+
+        <form id="formCadastro">
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            </div>
+            <div class="campo">
+                <label for="sobrenome">Sobrenome</label>
+                <input type="text" id="sobrenome" name="sobrenome" placeholder="Digite seu sobrenome" required>
+            </div>
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+            </div>
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Crie uma senha" minlength="4" required>
+            </div>
+            <button type="submit">Cadastrar usuário</button>
+            <p id="mensagem" role="status" aria-live="polite"></p>
+        </form>
+
+        <section class="usuarios">
+            <h2>Usuários cadastrados</h2>
+            <div id="listaUsuarios"></div>
+        </section>
+        <p class="link-acesso">Já tem cadastro? <a href="login.html">Fazer login</a></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
